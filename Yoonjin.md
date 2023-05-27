@@ -1,7 +1,7 @@
 ## 사용자의 운동 설정 사항을 저장하기 위한 WorkoutSettingsView 구현
 
-### * 사용자의 방문 여부, 옵션 선택 여부를 저장하기 위해 AppStorage를 사용하였습니다.
-### * 커스텀 Navigation버튼을 사용하고자 dismiss와 navigationBarBackButtonHidden()을 사용해 버튼이 중첩되는 경우를 막았습니다.
+### - 사용자의 방문 여부, 옵션 선택 여부를 저장하기 위해 AppStorage를 사용하였습니다.
+### - 커스텀 Navigation버튼을 사용하고자 dismiss와 navigationBarBackButtonHidden()을 사용해 버튼이 중첩되는 경우를 막았습니다.
 `
 import SwiftUI
 
