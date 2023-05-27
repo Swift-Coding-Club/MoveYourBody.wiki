@@ -4,7 +4,6 @@
 - 커스텀 Navigation버튼을 사용하고자 dismiss와 navigationBarBackButtonHidden()을 사용해 버튼이 중첩되는 경우를 막았습니다.
 
 `
-
 struct WorkoutSettingsView: View {
     @StateObject var settings = WorkoutSettingsManager.shared
     
