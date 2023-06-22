@@ -1,6 +1,6 @@
 
 ### 😲 Learned
-- AppStorage의 사용 방법에 대해 익힘.
+- AppStorage의 사용 방법에 대해 익힘
 - MVC -> MVVM으로 변경하며 MVVM의 개념에 대해 배울 수 있었음
 - 첫 iOS앱 앱스토어 배포 성공!
 
