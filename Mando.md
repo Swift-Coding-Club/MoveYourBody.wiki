@@ -1,8 +1,15 @@
-## 사용자의 운동 설정 사항을 저장하기 위한 WorkoutSettingsView 구현
 
-- 사용자의 방문 여부, 옵션 선택 여부를 저장하기 위해 AppStorage를 사용하였습니다.
-- 커스텀 Navigation버튼을 사용하고자 dismiss와 navigationBarBackButtonHidden()을 사용해 버튼이 중첩되는 경우를 막았습니다.
+### 😲 Learned
+- AppStorage의 사용 방법에 대해 익힘.
+- MVC -> MVVM으로 변경하며 MVVM의 개념에 대해 배울 수 있었음
+- 첫 iOS앱 앱스토어 배포 성공!
 
+### ✏️ Todo
+- 파이어베이스를 사용한 로그인 기능 구현 (진행중)
+- 캘린더에 운동한 날 표시
+
+### 💻 Code
+- 사용자의 운동 설정 사항을 저장하기 위한 WorkoutSettingsView 구현
 ```
 struct WorkoutSettingsView: View {
     @StateObject var settings = WorkoutSettingsManager.shared
